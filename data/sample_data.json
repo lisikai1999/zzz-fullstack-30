@@ -1,0 +1,54 @@
+{
+  "triples": [
+    {"subject": "张三", "subject_type": "Person", "predicate": "负责", "object": "智能推荐项目", "object_type": "Project"},
+    {"subject": "张三", "subject_type": "Person", "predicate": "负责", "object": "数据平台项目", "object_type": "Project"},
+    {"subject": "张三", "subject_type": "Person", "predicate": "属于", "object": "技术研发部", "object_type": "Department"},
+    {"subject": "李四", "subject_type": "Person", "predicate": "负责", "object": "用户中心项目", "object_type": "Project"},
+    {"subject": "李四", "subject_type": "Person", "predicate": "属于", "object": "产品部", "object_type": "Department"},
+    {"subject": "李四", "subject_type": "Person", "predicate": "参与", "object": "智能推荐项目", "object_type": "Project"},
+    {"subject": "王五", "subject_type": "Person", "predicate": "负责", "object": "支付系统项目", "object_type": "Project"},
+    {"subject": "王五", "subject_type": "Person", "predicate": "属于", "object": "技术研发部", "object_type": "Department"},
+    {"subject": "王五", "subject_type": "Person", "predicate": "参与", "object": "数据平台项目", "object_type": "Project"},
+    {"subject": "赵六", "subject_type": "Person", "predicate": "负责", "object": "移动端项目", "object_type": "Project"},
+    {"subject": "赵六", "subject_type": "Person", "predicate": "属于", "object": "移动开发组", "object_type": "Department"},
+    {"subject": "赵六", "subject_type": "Person", "predicate": "参与", "object": "用户中心项目", "object_type": "Project"},
+    {"subject": "陈七", "subject_type": "Person", "predicate": "属于", "object": "技术研发部", "object_type": "Department"},
+    {"subject": "陈七", "subject_type": "Person", "predicate": "参与", "object": "智能推荐项目", "object_type": "Project"},
+    {"subject": "陈七", "subject_type": "Person", "predicate": "参与", "object": "支付系统项目", "object_type": "Project"},
+
+    {"subject": "智能推荐项目", "subject_type": "Project", "predicate": "属于", "object": "技术研发部", "object_type": "Department"},
+    {"subject": "数据平台项目", "subject_type": "Project", "predicate": "属于", "object": "技术研发部", "object_type": "Department"},
+    {"subject": "用户中心项目", "subject_type": "Project", "predicate": "属于", "object": "产品部", "object_type": "Department"},
+    {"subject": "支付系统项目", "subject_type": "Project", "predicate": "属于", "object": "技术研发部", "object_type": "Department"},
+    {"subject": "移动端项目", "subject_type": "Project", "predicate": "属于", "object": "移动开发组", "object_type": "Department"},
+
+    {"subject": "智能推荐产品", "subject_type": "Product", "predicate": "依赖", "object": "推荐引擎组件", "object_type": "Component"},
+    {"subject": "智能推荐产品", "subject_type": "Product", "predicate": "依赖", "object": "数据采集SDK", "object_type": "Component"},
+    {"subject": "智能推荐产品", "subject_type": "Product", "predicate": "依赖", "object": "用户画像服务", "object_type": "Component"},
+    {"subject": "支付产品", "subject_type": "Product", "predicate": "依赖", "object": "加密组件", "object_type": "Component"},
+    {"subject": "支付产品", "subject_type": "Product", "predicate": "依赖", "object": "老版本日志库", "object_type": "Component"},
+    {"subject": "用户中心产品", "subject_type": "Product", "predicate": "依赖", "object": "用户画像服务", "object_type": "Component"},
+    {"subject": "用户中心产品", "subject_type": "Product", "predicate": "依赖", "object": "老版本日志库", "object_type": "Component"},
+    {"subject": "移动App", "subject_type": "Product", "predicate": "依赖", "object": "推送服务SDK", "object_type": "Component"},
+    {"subject": "移动App", "subject_type": "Product", "predicate": "依赖", "object": "老版本日志库", "object_type": "Component"},
+
+    {"subject": "老版本日志库", "subject_type": "Component", "predicate": "停止维护", "object": "技术委员会", "object_type": "Department"},
+    {"subject": "推荐引擎组件", "subject_type": "Component", "predicate": "维护", "object": "张三", "object_type": "Person"},
+    {"subject": "数据采集SDK", "subject_type": "Component", "predicate": "维护", "object": "陈七", "object_type": "Person"},
+    {"subject": "用户画像服务", "subject_type": "Component", "predicate": "维护", "object": "李四", "object_type": "Person"},
+    {"subject": "加密组件", "subject_type": "Component", "predicate": "维护", "object": "王五", "object_type": "Person"},
+    {"subject": "推送服务SDK", "subject_type": "Component", "predicate": "维护", "object": "赵六", "object_type": "Person"},
+
+    {"subject": "智能推荐项目", "subject_type": "Project", "predicate": "产出", "object": "智能推荐产品", "object_type": "Product"},
+    {"subject": "支付系统项目", "subject_type": "Project", "predicate": "产出", "object": "支付产品", "object_type": "Product"},
+    {"subject": "用户中心项目", "subject_type": "Project", "predicate": "产出", "object": "用户中心产品", "object_type": "Product"},
+    {"subject": "移动端项目", "subject_type": "Project", "predicate": "产出", "object": "移动App", "object_type": "Product"},
+
+    {"subject": "技术研发部", "subject_type": "Department", "predicate": "包含", "object": "移动开发组", "object_type": "Department"},
+    {"subject": "张三", "subject_type": "Person", "predicate": "汇报", "object": "刘总", "object_type": "Person"},
+    {"subject": "李四", "subject_type": "Person", "predicate": "汇报", "object": "刘总", "object_type": "Person"},
+    {"subject": "王五", "subject_type": "Person", "predicate": "汇报", "object": "张三", "object_type": "Person"},
+    {"subject": "赵六", "subject_type": "Person", "predicate": "汇报", "object": "张三", "object_type": "Person"},
+    {"subject": "刘总", "subject_type": "Person", "predicate": "负责", "object": "技术研发部", "object_type": "Department"}
+  ]
+}
